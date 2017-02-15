@@ -6,7 +6,3 @@ No longer supported, and even with BOY this was only functional in an undisturbe
 
 TODO Still support this as plain "open in tab"
 
-### "Open Webpage"
-The "Open Webpage" action is now handled by the "Open File" action.
-
-TODO Open http:// in web browser, translate existing "Open Webpage" actions
