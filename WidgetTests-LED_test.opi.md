@@ -19,6 +19,3 @@ if ((color.getRed() * 299) + (color.getGreen() * 587) + (color.getBlue() * 114) 
 else
    .. WHITE ..
 ```
-
-### Square LED
-Display Builder needs to support it.
