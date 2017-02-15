@@ -1,6 +1,6 @@
 ### Boolean vs. Multi-State LED
 Display Builder uses plain LED for boolean PV, with on/off label and support for a 'bit' in a numeric value.
-In addition, there's a Multi-State LED that has more than 2 states, each with label and value.
+A separate Multi-State LED handles more than 2 states, each with label and value, requiring a numeric value, no 'bit' support..
 
 BOY combined this into one LED where details of properties and their behavior changed when the number of states was two or more.
 
