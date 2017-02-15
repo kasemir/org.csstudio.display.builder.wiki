@@ -2,7 +2,10 @@
 The script API changed, so scripts need to be updated (unrelated to button).
 
 ### Open Display in View to left, right, ..
-No longer supported, and even with BOY this was only functional in an undisturbed Runtime perspective.
+With BOY, the left, right, .. positioning was only functional in an undisturbed Runtime perspective, and even then control over the actual location was very limited.
 
-TODO Still support this as plain "open in tab"
+Display Builder handles these actions by opening in a new 'Tab'.
 
+### Multiple Actions on a Button
+Display Builder turns button into a drop-down for selecting one action.
+Currently no option to execute all actions on one click.
