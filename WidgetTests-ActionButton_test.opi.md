@@ -7,5 +7,7 @@ With BOY, the left, right, .. positioning was only functional in an undisturbed 
 Display Builder handles these actions by opening in a new 'Tab'.
 
 ### Multiple Actions on a Button
-Display Builder turns button into a drop-down for selecting one action.
+When there are multiple actions assigned to an Action Button, Display Builder always presents a drop-down for selecting one action.
 Currently no option to execute all actions on one click.
+
+==> Could add an 'execute_all' option (aka 'hook_all')
