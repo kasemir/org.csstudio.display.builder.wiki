@@ -6,3 +6,4 @@ and determine which differences should be eliminated, minimized or accepted.
 
  * [[WidgetTests/LED_test.opi]]
  * [[WidgetTests/ActionButton_test.opi]]
+ * [[WidgetTests/ComboBox_test.opi]]
